@@ -1,0 +1,5 @@
+openpyxl
+python-calamine
+streamlit
+pandas
+plotly
