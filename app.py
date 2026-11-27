@@ -12,9 +12,6 @@ tab = pd.read_csv(caminho_arquivo, sep = ";", encoding="utf-8", decimal=",")
 
 
 
-
-
-
 st.title("Dados transporte")
 st.header("Dados")
 st.sidebar.header("Filtros")
